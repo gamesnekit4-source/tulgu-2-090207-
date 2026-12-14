@@ -1,0 +1,6 @@
+{
+  "name": "tulgu-2-090207",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "dependencies": { "@netlify/blobs": "^9.1.0" }
+}
